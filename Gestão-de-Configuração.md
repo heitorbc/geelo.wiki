@@ -11,7 +11,7 @@ Quando for feito o commit na branch master, o ambiente de integração contínua
 Será utilizada a IDE de desenvolvimento em nuvem Cloud9, permitindo assim o desenvolvimento simultâneo de uma mesma funcionalidade e hospedagem para realização de deploy.
 
  
-##Arquitetura da Integração Contínua e Entrega Contínua
+## Arquitetura da Integração Contínua e Entrega Contínua
 A arquitetura de ferramentas que serão utilizadas na gestão de configuração são apresentadas conforme abaixo:
 
 ![](http://i66.tinypic.com/10wo65j.jpg)
