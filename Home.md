@@ -9,7 +9,7 @@
 - Minimundo
 - Modelagem
 
-### Gestão de Projeto
+### [Gestão de Projeto](https://github.com/heitorbc/geelo/wiki/Gest%C3%A3o-de-Projeto)
 - Project Model Canvas
 - BackLog
 
