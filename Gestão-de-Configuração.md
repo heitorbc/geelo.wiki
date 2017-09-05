@@ -1,4 +1,4 @@
-##Metodologia
+## Metodologia
 
 Para controlar as alterações que serão feitas no código, utilizaremos o git mesclando as dinâmicas de Gitflow e Branch de funcionalidade que serão descritas abaixo:
 
@@ -14,7 +14,7 @@ Será utilizada a IDE de desenvolvimento em nuvem Cloud9, permitindo assim o des
 ##Arquitetura da Integração Contínua e Entrega Contínua
 A arquitetura de ferramentas que serão utilizadas na gestão de configuração são apresentadas conforme abaixo:
 
-![](http://i65.tinypic.com/2dv3olu.png)
+![](http://i66.tinypic.com/10wo65j.jpg)
 
 A gestão de projeto se dará utilizando as técnicas de projetos Ágeis. O modelo escolhido para a utilização é o Scrum. A ferramenta de gestão a ser utilizada será a ferramenta Taiga, por permitir o controle sobre o backlog de histórias de usuário, gerar rastreabilidade dos requisitos e sua implementação. Além disso, há a possibilidade do acompanhamento de progresso da equipe através de gráfico Burndown, sendo gerado em tempo real. Os sprints terão durações variadas de acordo com as entregas, onde no final de cada ciclo será feita uma apresentação das funcionalidades desenvolvidas ao cliente. 
 
