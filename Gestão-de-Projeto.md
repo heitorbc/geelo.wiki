@@ -3,4 +3,4 @@
 
 ## Backlog de Projeto
 ![](http://i64.tinypic.com/akd7hk.png)
-[> Planilha <](https://docs.google.com/spreadsheets/d/1ibmnugJB_4HffXLfrp4GaGWjyRxeSBr7CrpuwDMhbLI/edit?usp=sharing)
+O Product Backlog completo pode ser encontrado neste [>link<](https://docs.google.com/spreadsheets/d/1ibmnugJB_4HffXLfrp4GaGWjyRxeSBr7CrpuwDMhbLI/edit?usp=sharing)
