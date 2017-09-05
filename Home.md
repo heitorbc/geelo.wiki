@@ -13,5 +13,5 @@
 - Project Model Canvas
 - BackLog
 
-### Gestão de Configuração
+### [Gestão de Configuração](https://github.com/heitorbc/geelo/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o)
 
