@@ -3,7 +3,7 @@
 - Thales Carreta Vescovi
 
 
-**LES**
+## **LES**
 ## Sumário
 ### [Gerência de Requisitos](https://github.com/heitorbc/geelo/wiki/Ger%C3%AAncia-de-Requisitos)
 - Minimundo
