@@ -1,4 +1,3 @@
-# Gerência de Requisitos
 ## Minimundo
 
 A Loteria Praia do Suá, visando melhoria dos seus processos, deseja a criação de um sistema de informação que realize o controle da venda de produtos lotéricos objetivando além da realização de relatórios e a extração de informações estratégicas para alavancar suas vendas. O Sistema deverá permitir o controle de vendas de produtos que não são controlados pelo sistema da Caixa Econômica Federal - CEF. Os produtos comercializados pela Loteria, controlados pelo sistema existente, são os jogos de prognóstico: Mega-Sena, Quina, Dupla-Sena, Lotomania, Lotofácil, Timemania, Lotogol e Loteca. 
