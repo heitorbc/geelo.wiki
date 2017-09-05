@@ -5,4 +5,4 @@ O sistema a ser implementado deverá permitir o controle de produtos comercializ
 
 
 ## Modelagem
-![](http://i68.tinypic.com/24y8t2e.png)
+![](http://i64.tinypic.com/30hq7gp.png)
