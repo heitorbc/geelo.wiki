@@ -4,7 +4,7 @@
 
 
 ## LES
-** Sumário **
+**Sumário**
 ### [Gerência de Requisitos](https://github.com/heitorbc/geelo/wiki/Ger%C3%AAncia-de-Requisitos)
 - Minimundo
 - Modelagem
