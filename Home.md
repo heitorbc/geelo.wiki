@@ -3,12 +3,11 @@
 - Thales Carreta Vescovi
 
 
-[![Build Status](https://travis-ci.org/heitorbc/geelo.svg?branch=master)](https://travis-ci.org/heitorbc/geelo)
+[![Build Status](https://travis-ci.org/heitorbc/geelo.svg?branch=master)](https://travis-ci.org/heitorbc/geelo) <p>
+[Sonar](https://sonarcloud.io/dashboard?id=geelo) <p>
+[Taiga](https://tree.taiga.io/project/thales_roll-les-geelo/backlog) <p>
+[Heroku](https://geelo.herokuapp.com) - Login/Senha somente no documento compartilhado <p>
 
-Links:
-Sonar: https://sonarcloud.io/dashboard?id=geelo
-Taiga: https://tree.taiga.io/project/thales_roll-les-geelo/backlog
-Deploy: https://geelo.herokuapp.com (Login/Senha somente no documento compartilhado)
 
 ## LES
 **Sumário**
