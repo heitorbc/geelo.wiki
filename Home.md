@@ -3,6 +3,9 @@
 - Thales Carreta Vescovi
 
 
+[![Build Status](https://travis-ci.org/heitorbc/geelo.svg?branch=desenvolvimento)](https://travis-ci.org/heitorbc/geelo)
+
+
 ## LES
 **Sumário**
 ### [1. Gerência de Requisitos](https://github.com/heitorbc/geelo/wiki/Ger%C3%AAncia-de-Requisitos)
