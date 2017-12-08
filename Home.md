@@ -4,7 +4,7 @@
 
 
 [![Build Status](https://travis-ci.org/heitorbc/geelo.svg?branch=master)](https://travis-ci.org/heitorbc/geelo)
-[![Build Status](https://sonarcloud.io/dashboard?id=geelo)](https://sonarcloud.io/dashboard?id=geelo)
+[![Quality Status](https://sonarcloud.io/organizations/heitorbc-github/projects)](https://sonarcloud.io/dashboard?id=geelo)
 
 
 
