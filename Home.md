@@ -3,7 +3,9 @@
 - Thales Carreta Vescovi
 
 
-[![Build Status](https://travis-ci.org/heitorbc/geelo.svg?branch=desenvolvimento)](https://travis-ci.org/heitorbc/geelo)
+[![Build Status](https://travis-ci.org/heitorbc/geelo.svg?branch=master)](https://travis-ci.org/heitorbc/geelo)
+[![Build Status](https://sonarcloud.io/dashboard?id=geelo)](https://sonarcloud.io/dashboard?id=geelo)
+
 
 
 ## LES
